@@ -1,3 +1,4 @@
+* 13 May 2021 Version update: MOODLE_311 STABLE - php 8.0
 * 20 Oct 2020 Version update: Search function added
 * 01 Oct 2020 Version update: Fix supported returntypes
 * 14 Jun 2020 Version update: MOODLE_39_STABLE
